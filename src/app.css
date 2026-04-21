@@ -1,0 +1,28 @@
+/* Stretch the view switcher tab bar (Overview, Valuation, Custom, etc.) to full width */
+#screener-views-table {
+  width: 100% !important;
+}
+
+/* Truncate long news headlines with ellipsis; expand on hover */
+#screener-table td:has(> a.tab-link[onclick^='trackAndOpenNews']) {
+  width: 100%;
+  max-width: 0;
+  white-space: nowrap;
+
+  & > a {
+    display: block;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    background-color: inherit;
+
+    &:hover {
+      position: absolute;
+      z-index: 1000;
+      /* Match Finviz's dark row background so expanded text covers adjacent cells */
+      background-color: rgb(53 57 69 / var(--tw-bg-opacity));
+      background-size: cover;
+      width: fit-content;
+    }
+  }
+}
