@@ -16,7 +16,7 @@ export default defineConfig({
         author: pkg.author,
         icon: 'https://www.google.com/s2/favicons?sz=64&domain=finviz.com',
         namespace: 'com.cartercarling.finviz-tampermonkey',
-        match: ['https://elite.finviz.com/screener.ashx*'],
+        match: ['https://elite.finviz.com/screener*'],
         source: 'https://github.com/carter121/finviz-tampermonkey',
         updateURL: 'https://carter121.github.io/finviz-tampermonkey/finviz-tampermonkey.user.js',
         downloadURL: 'https://carter121.github.io/finviz-tampermonkey/finviz-tampermonkey.user.js',
